@@ -4,7 +4,7 @@
 
 ## Запуск
 
-[https://vatalone.github.io/teg-project/](https://soyzy-code1.github.io/yandex-sprint-project/)
+https://soyzy-code1.github.io/yandex-sprint-project/
 
 Откройте `index.html` в современном браузере или запустите папку через Live Server в Visual Studio Code. Сборщик, npm-пакеты и внешние CDN не требуются.
 
