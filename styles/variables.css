@@ -1,0 +1,24 @@
+:root {
+    color-scheme: light;
+
+    --font-main: "Inter", Arial, sans-serif;
+    --font-accent: "Press Start 2P", "Courier New", monospace;
+
+    --color-text: #000000;
+    --color-background: #ffffff;
+    --color-accent: #ff0000;
+    --color-header-start: #e7e7e7;
+    --color-header-end: #1a1a1a;
+    --color-backdrop: rgb(0 0 0 / 70%);
+
+    --border-width: 2px;
+    --content-width: 700px;
+    --card-gap: 50px;
+    --content-padding: 25px;
+    --text-size: 18px;
+    --text-line-height: 1.1666667;
+
+    --transition-fast: 0.15s ease;
+    --transition-medium: 0.3s ease;
+    --transition-slow: 0.45s ease-in-out;
+}

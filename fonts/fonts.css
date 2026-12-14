@@ -1,0 +1,21 @@
+/* Локальные шрифты. Inter — вариативный, Press Start 2P — статический. */
+@font-face {
+    font-family: "Inter";
+    src:
+        url("./Inter-Variable.woff2") format("woff2 supports variations"),
+        url("./Inter-Variable.woff2") format("woff2-variations"),
+        url("./Inter-Variable.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Press Start 2P";
+    src:
+        url("./PressStart2P-Regular.woff2") format("woff2"),
+        url("./PressStart2P-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
